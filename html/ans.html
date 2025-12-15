@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const orders = [
+  {
+    orderId: 1,
+    items: [
+      { name: 'apple', quantity: 5 },
+      { name: 'banana', quantity: 2 },
+    ],
+  },
+  {
+    orderId: 2,
+    items: [
+      { name: 'orange', quantity: 10 },
+      { name: 'apple', quantity: 3 },
+    ],
+  },
+  {
+    orderId: 3,
+    items: [
+      { name: 'banana', quantity: 5 },
+      { name: 'orange', quantity: 2 },
+    ],
+  },
+];
+        const fruitTotals = orders.reduce((acc, order) => {
+  order.items.forEach(item => {
+    if (acc[item.name]) {
+      acc[item.name] += item.quantity;
+    } else {
+      acc[item.name] = item.quantity;
+    }
+  });
+  return acc;
+}, {});
+
+console.log(fruitTotals);
+    </script>
+</body>
+</html>

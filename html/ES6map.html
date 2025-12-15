@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const sample = [1,2,3] //  array
+ const newSample = sample.map((element)=>{
+   if(element ===3) {
+   	return element
+   } else {
+   	return element+3
+   }
+ }) 
+//const newSample = sample.map((element)=>element+1)
+// console.log(sample)
+// console.log(newSample)
+
+const nameArray = ["manoj","akash", "bincy"] 
+
+/* [{name:"manoj", age:30}, {name:"aksha", age:30}] */
+
+const res = nameArray.map((ele)=>{
+	return {name: ele, age:30}
+})
+//console.log(res)
+
+const students = [
+  { name: 'Alice', scores: [65, 42, 78, 90] },
+  { name: 'Bob', scores: [55, 48, 36, 72] },
+  { name: 'Charlie', scores: [82, 63, 45, 70] },
+];
+const newResults = students.map(student => {
+  const results = student.scores.map(score => (score > 40 ? 'Pass' : 'Fail'));
+  return {
+    name: student.name,
+    results: results
+  };
+});
+
+console.log(newResults)
+
+
+
+
+const orders = [
+  {
+    orderId: 1,
+    items: [
+      { name: 'apple', quantity: 5 },
+      { name: 'banana', quantity: 2 },
+    ],
+  },
+  {
+    orderId: 2,
+    items: [
+      { name: 'orange', quantity: 10 },
+      { name: 'apple', quantity: 3 },
+    ],
+  },
+  {
+    orderId: 3,
+    items: [
+      { name: 'banana', quantity: 5 },
+      { name: 'orange', quantity: 2 },
+    ],
+  },
+];
+
+// const newOrders = orders.map(fruits => {
+//   const results = fruits.quantity.map(quantity => (quantity >orderId 1+ orderId 2+orderId 3));
+//   return {
+//      name: fruits.name,
+//     quantity: results
+//   };
+// });
+
+// console.log(newOrders)
+
+    </script>
+</body>
+</html>

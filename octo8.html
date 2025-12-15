@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+const data=[
+    {
+        id:"1",
+        name:"Jibin",
+       
+    },
+    {
+        id:"2",
+        name:"Alan",
+       
+    },
+    {
+        id:"3",
+        name:"Alin",
+       
+    },
+]
+function rating(name,value){
+
+
+for(let i=0;i<data.length;i++){
+
+if(data[i].name==name){
+
+    data[i].rating=value
+    console.log(data[i])
+
+}else{
+    console.log("not found")
+}
+}
+
+}
+
+rating("Jibin",5)
+
+
+
+const rating=(name,rating)=>{
+    const newData=data.map((obj)=>{
+      
+   
+       return(
+           {...obj,rating:rating}
+       )
+      })
+      console.log(newData)
+   }
+   
+
+
+   rating("Jibin",5)
+
+
+    </script>
+

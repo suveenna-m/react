@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        function swap(){
+            var a =parseInt(document.getElementById('i1').value);
+            var b =parseInt(document.getElementById('i2').value);
+            var tem=a;
+            a=b;
+            b=tem;
+
+            document.getElementById('d1').innerHTML=a;
+            document.getElementById('d2').innerHTML=b;
+
+
+        }
+       
+     </script>
+
+<p id="d1"></p>
+<p id="d2"></p>
+<input type="text" id="i1">
+<input type="text" id="i2">
+<button onclick="swap()">click</button>
+
+</body>
+</html>

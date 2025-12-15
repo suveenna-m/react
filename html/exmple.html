@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        const sample = 
+        "hi how are you";
+        const word = sample.split(" ");
+        console.log(word);
+        let newString = "";
+        for (i = 0; i < word.length; i++) {
+
+            newString = newString + " " + word[i].split("").reverse().join("")
+
+
+        }
+        console.log(newString)
+
+
+        const num = [1, 2, 3, 4, 3, 5, 6]
+
+        let newNum = []
+        for (let i = 0; i < num.length; i++) { 
+            if (!newNum.includes(num[i])) { 
+                newNum.push(num[i]); 
+            }
+        }
+
+
+
+        let result = newNum.join("");
+        console.log(result);
+    </script>
+</body>
+
+</html>

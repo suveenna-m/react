@@ -1,0 +1,40 @@
+function myFunction() {
+            const x=document.getElementById('demo1').value
+            if(x%2==0){
+                document.getElementById('demo').innerHTML = 'Even'
+
+            }else{
+                document.getElementById('demo').innerHTML = 'Odd'
+            }
+
+        }
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function Grade()
+        {
+            var in1=parseInt(document.getElementById('inp1').value);
+            var in2=parseInt(document.getElementById('inp2').value);
+            var in3=parseInt(document.getElementById('inp3').value);
+            var avg=(in1+in2+in3)/3;
+            if(avg>=90){
+              document.getElementById('inp1').innerHTML = 'A'
+            }
+            else if(avg>=80){
+              document.getElementById('inp1').innerHTML = 'B'
+            }
+            else if(avg>=70){
+              document.getElementById('inp1').innerHTML = 'C'
+            }
+            else {
+              document.getElementById('inp1').innerHTML = 'A'
+            }
+        }

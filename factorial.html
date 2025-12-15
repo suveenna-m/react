@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <p id="p1">Enter a positive integer:</p>
+    <input type="number" id="numberInput" min="0">
+    <button onclick="Factorial()">Calculate</button>
+
+   <script>
+        // const number = parseInt(prompt('Enter a positive integer: '));
+
+        // if (number >= 0) {
+        //     let fact = 1;
+
+        //     for (let i = 1; i <= number; i++) {
+        //         fact = fact * i;
+        //     }
+
+        //     alert(`The factorial of ${number} is ${fact}`);
+        // } else {
+        //     alert('Please enter a valid positive integer.');
+        // }
+
+        function Factorial() {
+            const number = parseInt(document.getElementById('numberInput').value);
+
+            if (number >= 0) {
+                let fact = 1;
+
+                for (let i = 1; i <= number; i++) {
+                    fact = fact * i;
+                }
+
+                document.getElementById('p1').innerHTML = `The factorial of ${number} is ${fact}`;
+            } else {
+                document.getElementById('p1').innerHTML = 'Please enter a valid positive integer.';
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const student={name:"Roger",age:15}
+        console.log(student)
+
+        const stud=new Object({name:"Roger",age:15})
+        console.log(stud)
+
+        const std={}
+        std.name="roger"
+        std.age=15
+        console.log(std)
+
+        
+        console.log(student.name)  // to access a key = object.key
+
+       
+        console.log( student['name'])
+
+        student.name="joy"           //change the vaLUE
+        console.log(student.name)
+        
+        student[name]="joy"
+        console.log( student['name'])
+
+        delete stud.age;
+        console.log(stud)
+
+        const st={name:"roy",age:10,school:{sname:"ggv"},dep:{dname:"IT"}} //nested object
+
+        console.log(st.school.sname)
+        console.log(st.school["sname"])
+        console.log(st["school"]["sname"])
+        console.log(st.dep.dname)
+             
+        for(let key in student){
+            console.log(student[key])
+        }
+
+        //in method
+
+        const stdt={name:"roger",age:12,place:"kochi"}
+        console.log("age" in stdt)     // property in object(boolen result)
+    
+        console.log("department" in stdt)
+
+        //hasown property
+
+        stdt.hasOwnProperty("age")
+        console.log(stdt.age) // object.hasOwnProperty("property")
+
+
+        const stn={name:"ram",age:20,
+            detail:function(){
+
+                return this.name +" " + this.age
+                // console.log( this.name)
+
+            }
+        }
+
+        console.log(stn.detail())
+    //    stn.detail()
+
+    //execs
+
+    // const company={name:"rogersoft",location:"kochi",course:{python:5,react:5}} //nested object
+
+    // console.log(company.course.python)
+
+    //  delete company.location;
+     
+
+    //  company.course.python =10
+    //  console.log(company)
+
+    const company={name:"rogersoft",location:"KOCHI",course:{python:5,react:5},
+//       capital:function(){
+//         return this.name.toUpperCase();
+//       }
+// }
+// console.log(company.capital())
+        lower:function(){
+            return this.location.toLowerCase();
+        }
+    }
+    console.log(company.lower())
+
+
+
+     
+
+
+
+
+
+
+
+
+
+
+
+
+
+        
+
+    </script>
+</body>
+</html>

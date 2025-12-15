@@ -1,0 +1,26 @@
+<html>
+
+<body>
+
+    <input type="text" name="" id="demo1">
+    <button onclick="myFunction()">Check</button>
+    <p id="demo"></p>
+
+    <script>
+        function myFunction() {
+            const x = document.getElementById('demo1').value
+            if (x % 2 == 0) {
+                document.getElementById('demo').innerHTML = 'Even'
+
+            } else {
+                document.getElementById('demo').innerHTML = 'Odd'
+            }
+
+        }
+    </script>
+
+    
+
+</body>
+
+</html>

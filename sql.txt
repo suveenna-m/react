@@ -1,0 +1,13 @@
+sql server download
+basic
+C:\Program Files\Microsoft SQL Server
+
+install ssms
+download ssms(SQL server managent studio)
+
+DDL
+create database: CREATE DATABASE Database_name;
+
+create database Rogersoft;
+use Rogersoft;
+create table student(ID int,Name varchar(15), Email_ID varchar(25),Department varchar(20),DOB date,Place varchar(30),Gender varchar(10))
